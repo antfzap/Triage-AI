@@ -1,0 +1,26 @@
+[
+  {
+    "customer": "Alex Morgan",
+    "email": "alex@example.com",
+    "subject": "I was charged twice",
+    "message": "I noticed two charges for the same subscription this morning."
+  },
+  {
+    "customer": "Jamie Lee",
+    "email": "jamie@example.com",
+    "subject": "Cannot log in",
+    "message": "I reset my password but still cannot access my account."
+  },
+  {
+    "customer": "Taylor Kim",
+    "email": "taylor@example.com",
+    "subject": "Possible fraud",
+    "message": "I see a suspicious charge and think this may be fraud."
+  },
+  {
+    "customer": "Sam Rivera",
+    "email": "sam@example.com",
+    "subject": "Feature request",
+    "message": "Please add an option to export reports to CSV."
+  }
+]
